@@ -94,10 +94,6 @@ export default function CVPage() {
           <strong>Intérêts :</strong> {cvData.interests.join(", ")}
         </p>
       </section>
-
-      <footer className="border-t pt-4 text-xs opacity-75">
-        Site statique écoresponsable — 0 image, 0 police externe, 0 tracking.
-      </footer>
     </main>
   );
 }
